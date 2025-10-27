@@ -1,0 +1,11 @@
+while True:
+    user_input: str = input('123 ')
+
+    if user_input == 'hello':
+        print('bot: Hello!')
+    elif user_input == 'how are you?':
+        print('bot: Im not doing good')
+    elif user_input == 'python or javascript':
+        print('bot: python')
+    else:
+        print('bot: sorry, i did not understand you')
